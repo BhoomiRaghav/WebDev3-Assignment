@@ -1,6 +1,4 @@
-# Smart Utility Toolkit
-
-Lab Assignment 1 – Web Dev III (Node.js & Express Backend)
+## Lab Assignment 1 – Web Dev III (Node.js & Express Backend)
 
 ## Requirements
 
@@ -56,5 +54,3 @@ The program creates, reads, updates, and deletes `test.txt`.
 ```bash
 node dice.js
 ```
-
-Five dice rolls are generated using the Node.js `crypto` module.
